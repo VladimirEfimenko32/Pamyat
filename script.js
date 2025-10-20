@@ -1,0 +1,1 @@
+<script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A7af4b52cf1f6211cfb6d242d7480a51f85593b04a2dd8862ef149d0728e7032c&amp;width=320&amp;height=432&amp;lang=ru_RU&amp;scroll=true"></script>
